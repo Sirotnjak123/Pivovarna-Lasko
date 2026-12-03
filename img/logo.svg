@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 60" width="220" height="60">
+  <rect x="2" y="2" width="216" height="56" rx="10" fill="#0d3b22" stroke="#d4af37" stroke-width="2.5"/>
+  <circle cx="32" cy="30" r="18" fill="#d4af37"/>
+  <path d="M24 38 L32 16 L40 38 Z" fill="#0d3b22"/>
+  <circle cx="32" cy="28" r="3" fill="#d4af37"/>
+  <text x="60" y="27" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#d4af37">PIVOVARNA</text>
+  <text x="60" y="45" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#ffffff" letter-spacing="1.5">LAŠKO 1825</text>
+</svg>

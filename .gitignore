@@ -1,0 +1,30 @@
+# Pomožne datoteke pri prevajanju LaTeX dokumentov
+*.aux
+*.log
+*.toc
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.nav
+*.snm
+*.vrb
+
+# Sistemske datoteke (Windows / macOS / Linux)
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Nastavitve urejevalnikov in IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Začasne datoteke
+*.tmp
+*.bak

@@ -1,0 +1,507 @@
+/* Skupna CSS datoteka za spletno stran Pivovarne Laško */
+
+:root {
+  --zelena-temna: #0d3b22;
+  --zelena-osnovna: #165733;
+  --zlata: #d4af37;
+  --zlata-svetla: #f0d778;
+  --ozadje: #f7f6f1;
+  --bela: #ffffff;
+  --besedilo: #1e2420;
+  --siva-obroba: #d7ddd9;
+  --siva-tekst: #556159;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--ozadje);
+  color: var(--besedilo);
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  width: 92%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+/* --- GLAVA IN NAVIGACIJA --- */
+header {
+  background-color: var(--zelena-temna);
+  border-bottom: 3px solid var(--zlata);
+  padding: 14px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.logo-link {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.logo-link img {
+  height: 48px;
+  display: block;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  display: inline-block;
+  text-decoration: none;
+  color: var(--bela);
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: 6px;
+  border: 1.5px solid rgba(212, 175, 55, 0.45);
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+nav a:hover {
+  background-color: var(--zelena-osnovna);
+  border-color: var(--zlata);
+}
+
+nav a.active {
+  background-color: var(--zlata);
+  color: var(--zelena-temna);
+  border-color: var(--zlata);
+}
+
+/* --- GLAVNA VSEBINA --- */
+main {
+  flex: 1;
+  padding: 32px 0 48px;
+}
+
+section {
+  margin-bottom: 36px;
+}
+
+.card-box {
+  background-color: var(--bela);
+  border: 1px solid var(--siva-obroba);
+  border-radius: 10px;
+  padding: 28px;
+  box-shadow: 0 3px 10px rgba(13, 59, 34, 0.06);
+}
+
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--zelena-temna);
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.25;
+  margin-bottom: 14px;
+}
+
+h2 {
+  font-size: 1.55rem;
+  margin-bottom: 18px;
+  border-left: 5px solid var(--zlata);
+  padding-left: 12px;
+}
+
+h3 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+/* --- GUMBI --- */
+.btn {
+  display: inline-block;
+  padding: 11px 22px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: transform 0.15s, background-color 0.2s, color 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background-color: var(--zelena-temna);
+  color: var(--zlata-svetla);
+  border-color: var(--zelena-temna);
+}
+
+.btn-primary:hover {
+  background-color: var(--zelena-osnovna);
+}
+
+.btn-secondary {
+  background-color: var(--zlata);
+  color: var(--zelena-temna);
+  border-color: var(--zlata);
+}
+
+.btn-secondary:hover {
+  background-color: var(--zlata-svetla);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--zelena-temna);
+  border-color: var(--zelena-temna);
+}
+
+.btn-outline:hover {
+  background-color: var(--zelena-temna);
+  color: var(--bela);
+}
+
+/* --- HERO SEKCIJA (DOMOV) --- */
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.hero-text p {
+  font-size: 1.05rem;
+  color: var(--siva-tekst);
+  margin-bottom: 22px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 10px;
+  display: block;
+  border: 2px solid var(--siva-obroba);
+}
+
+/* --- MREŽA IZDELKOV (DOMOV & KATALOG) --- */
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.beer-card {
+  background-color: var(--bela);
+  border: 1px solid var(--siva-obroba);
+  border-radius: 10px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.beer-card:hover {
+  box-shadow: 0 6px 18px rgba(13, 59, 34, 0.12);
+  transform: translateY(-2px);
+}
+
+.beer-card img {
+  width: 100%;
+  height: 175px;
+  object-fit: contain;
+  border-radius: 6px;
+  margin-bottom: 14px;
+}
+
+.beer-meta {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--zelena-osnovna);
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.beer-desc {
+  font-size: 0.94rem;
+  color: var(--siva-tekst);
+  margin-bottom: 14px;
+}
+
+.beer-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  border-top: 1px solid var(--siva-obroba);
+}
+
+.price {
+  font-weight: 700;
+  color: var(--zelena-temna);
+  font-size: 1.05rem;
+}
+
+/* --- ČASOVNI TRAK ZGODOVINE (DOMOV) --- */
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-top: 12px;
+}
+
+.timeline-item {
+  background-color: var(--ozadje);
+  border-top: 4px solid var(--zelena-temna);
+  padding: 16px;
+  border-radius: 6px;
+}
+
+.timeline-year {
+  font-family: Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--zelena-osnovna);
+  margin-bottom: 6px;
+}
+
+.timeline-item p {
+  font-size: 0.92rem;
+  color: var(--siva-tekst);
+}
+
+/* --- FILTRIRANJE (KATALOG) --- */
+.filter-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 8px 15px;
+  border: 1.5px solid var(--zelena-temna);
+  background-color: var(--bela);
+  color: var(--zelena-temna);
+  border-radius: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background-color: var(--zelena-temna);
+  color: var(--zlata-svetla);
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-box label {
+  font-weight: 700;
+  color: var(--zelena-temna);
+}
+
+.search-box input {
+  padding: 8px 12px;
+  border: 1.5px solid var(--siva-obroba);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  min-width: 210px;
+}
+
+/* --- KONTAKT IN REZERVACIJA OGLEDA --- */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: var(--zelena-temna);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid var(--siva-obroba);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.96rem;
+  background-color: var(--bela);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--zelena-osnovna);
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.map-box img {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid var(--siva-obroba);
+  margin-bottom: 14px;
+}
+
+.info-list {
+  list-style: none;
+}
+
+.info-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--siva-obroba);
+  font-size: 0.95rem;
+}
+
+.info-list li:last-child {
+  border-bottom: none;
+}
+
+.status-msg {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 6px;
+  background-color: #e4f3ea;
+  border: 1px solid #2b7a4b;
+  color: #0d3b22;
+  font-weight: 600;
+  display: none;
+}
+
+/* --- NOGA (FOOTER) --- */
+footer {
+  background-color: var(--zelena-temna);
+  color: var(--bela);
+  border-top: 3px solid var(--zlata);
+  padding: 28px 0;
+  margin-top: auto;
+}
+
+.footer-grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.footer-info p {
+  font-size: 0.92rem;
+  color: #dce4df;
+  margin-bottom: 4px;
+}
+
+.footer-warning {
+  margin-top: 8px;
+  font-size: 0.82rem;
+  color: var(--zlata-svetla);
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.newsletter-form label {
+  font-weight: 700;
+  color: var(--zlata-svetla);
+  margin-right: 4px;
+}
+
+.newsletter-form input {
+  padding: 9px 12px;
+  border-radius: 6px;
+  border: none;
+  min-width: 210px;
+}
+
+.newsletter-status {
+  width: 100%;
+  font-size: 0.85rem;
+  color: var(--zlata-svetla);
+  margin-top: 4px;
+}
+
+/* --- ODZIVNOST (RESPONSIVE) --- */
+@media (max-width: 900px) {
+  .hero-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .timeline {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .grid-3,
+  .timeline {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    font-size: 1.65rem;
+  }
+}
