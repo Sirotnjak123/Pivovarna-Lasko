@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pivovarna Laško – Tradicija od leta 1825</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="logo-link" aria-label="Pivovarna Laško Domov">
+        <img src="img/logo.svg" alt="Logotip Pivovarna Laško 1825">
+      </a>
+      <nav aria-label="Glavna navigacija">
+        <ul>
+          <li><a href="index.html" class="active">1. Domov</a></li>
+          <li><a href="katalog.html">2. Katalog</a></li>
+          <li><a href="kontakt.html">3. Kontakt in ogled</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero sekcija -->
+    <section class="card-box hero-grid">
+      <div class="hero-text">
+        <h1>Pivovarna Laško – Tradicija od leta 1825</h1>
+        <p>
+          Že več kot dvesto let v objemu laških gričev in ob reki Savinji varimo piva, ki združujejo
+          neokrnjeno izvirsko vodo, izbrani slovenski hmelj in bogato pivovarsko znanje. Raziščite našo
+          ponudbo vrhunskih piv ali si rezervirajte voden ogled pivovarne z degustacijo.
+        </p>
+        <div class="hero-actions">
+          <a href="katalog.html" class="btn btn-primary">Katalog piv</a>
+          <a href="kontakt.html" class="btn btn-secondary">Rezerviraj ogled</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="img/pivovarna-hero.svg" alt="Ilustracija Pivovarne Laško ob reki Savinji">
+      </div>
+    </section>
+
+    <!-- Sekcija: Naša najljubša piva -->
+    <section class="card-box">
+      <h2>Naša najljubša piva</h2>
+      <div class="grid-3">
+        <article class="beer-card">
+          <div>
+            <img src="img/zlatorog.svg" alt="Laško Zlatorog">
+            <div class="beer-meta">Svetlo ležak pivo &bull; 4,9 % alk.</div>
+            <h3>Laško Zlatorog</h3>
+            <p class="beer-desc">
+              Legendarni slovenski ležak z izrazito, prijetno grenkobo štajerskega hmelja,
+              značilno zlato barvo in bogato peno.
+            </p>
+          </div>
+          <div class="beer-footer">
+            <span class="price">1,29 €</span>
+            <a href="katalog.html" class="btn btn-outline">V katalog</a>
+          </div>
+        </article>
+
+        <article class="beer-card">
+          <div>
+            <img src="img/dark.svg" alt="Laško Dark">
+            <div class="beer-meta">Temno pivo &bull; 5,9 % alk.</div>
+            <h3>Laško Dark</h3>
+            <p class="beer-desc">
+              Temno pivo polnega okusa, varjeno iz mešanice svetlega, karamelnega in praženega
+              ječmenovega slada z rahlim pridihom čokolade.
+            </p>
+          </div>
+          <div class="beer-footer">
+            <span class="price">1,45 €</span>
+            <a href="katalog.html" class="btn btn-outline">V katalog</a>
+          </div>
+        </article>
+
+        <article class="beer-card">
+          <div>
+            <img src="img/malt.svg" alt="Laško 0,0 %">
+            <div class="beer-meta">Brezalkoholno pivo &bull; 0,0 % alk.</div>
+            <h3>Laško 0,0 %</h3>
+            <p class="beer-desc">
+              Osvežilno brezalkoholno pivo s pravim pivovskim značajem, ki ohranja aromo
+              hmelja in slada za vsak trenutek dneva.
+            </p>
+          </div>
+          <div class="beer-footer">
+            <span class="price">1,19 €</span>
+            <a href="katalog.html" class="btn btn-outline">V katalog</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sekcija: Zgodovina -->
+    <section class="card-box">
+      <h2>Zgodovina pivovarne</h2>
+      <p>
+        Zgodba Pivovarne Laško se prepleta s tradicijo mesta Laško in slovenske gostoljubnosti.
+        Spodaj so predstavljeni ključni mejniki našega razvoja:
+      </p>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-year">1825</div>
+          <p>Medičar in svečar Franz Geyer v nekdanjem Valvasorjevem špitalu v Laškem zvari prvo pivo.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1938</div>
+          <p>Na trg pride znamenito svetlo pivo Zlatorog, ki kmalu postane zaščitni znak pivovarne.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1964</div>
+          <p>V Laškem se začne tradicionalna prireditev Pivo in cvetje, ki vsako leto privabi tisoče obiskovalcev.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2015–danes</div>
+          <p>Pivovarna postane del skupine Heineken ter vlaga v trajnostno proizvodnjo in čistejšo prihodnost.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-info">
+        <p><strong>Pivovarna Laško Union d.o.o.</strong></p>
+        <p>Trubarjeva ulica 28, 3270 Laško &bull; Tel: +386 3 734 80 00 &bull; info@lasko.eu</p>
+        <p class="footer-warning">Minister za zdravje opozarja: Uživanje alkohola lahko škoduje zdravju!</p>
+      </div>
+      <form class="newsletter-form" aria-label="Prijava na novice">
+        <label for="footer-email">Prijava na novice:</label>
+        <input type="email" id="footer-email" placeholder="vas.naslov@primer.si" required>
+        <button type="submit" class="btn btn-secondary">Prijava</button>
+        <div id="prijava-status" class="newsletter-status"></div>
+      </form>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
