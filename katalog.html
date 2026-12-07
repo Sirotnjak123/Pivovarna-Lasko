@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog piv in pijač – Pivovarna Laško</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="logo-link" aria-label="Pivovarna Laško Domov">
+        <img src="img/logo.svg" alt="Logotip Pivovarna Laško 1825">
+      </a>
+      <nav aria-label="Glavna navigacija">
+        <ul>
+          <li><a href="index.html">1. Domov</a></li>
+          <li><a href="katalog.html" class="active">2. Katalog</a></li>
+          <li><a href="kontakt.html">3. Kontakt in ogled</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Sekcija za filtriranje po vrsti -->
+    <section class="card-box">
+      <h1>Katalog piv in pijač</h1>
+      <p style="margin-bottom: 18px; color: #556159;">
+        Filtrirajte po vrsti pijače ali poiščite svoj najljubši izdelek iz naše ponudbe.
+      </p>
+      <div class="filter-bar">
+        <div class="filter-buttons" role="group" aria-label="Filtriraj po vrsti">
+          <button type="button" class="filter-btn active" data-filter="vsi">Vsi izdelki</button>
+          <button type="button" class="filter-btn" data-filter="svetlo">Svetlo</button>
+          <button type="button" class="filter-btn" data-filter="temno">Temno</button>
+          <button type="button" class="filter-btn" data-filter="radler">Radler</button>
+          <button type="button" class="filter-btn" data-filter="brezalkoholno">Brezalk.</button>
+        </div>
+        <div class="search-box">
+          <label for="iskanje-piv">Išči:</label>
+          <input type="text" id="iskanje-piv" placeholder="Vnesite ime piva...">
+        </div>
+      </div>
+    </section>
+
+    <!-- Mreža izdelkov (6 kartic) -->
+    <section class="card-box">
+      <h2>Izbrana ponudba Pivovarne Laško</h2>
+      <div class="grid-3">
+        <article class="beer-card" data-kategorija="svetlo">
+          <div>
+            <img src="img/zlatorog.svg" alt="Laško Zlatorog">
+            <div class="beer-meta">Svetlo pivo &bull; 4,9 % alk.</div>
+            <h3>Laško Zlatorog</h3>
+            <p class="beer-desc">
+              Svetli ležak bogate tradicije z izrazito hmeljno noto, kristalno zlato barvo
+              in uravnoteženo grenkobo. Priporočena temperatura serviranja: 6–8 °C.
+            </p>
+          </div>
+          <div class="beer-footer">
+            <span class="price">1,29 €</span>
+            <a href="kontakt.html" class="btn btn-primary">Povpraševanje</a>
+          </div>
+        </article>
+
+        <article class="beer-card" data-kategorija="svetlo">
+          <div>
+            <img src="img/club.svg" alt="Laško Club">
+            <div class="beer-meta">Svetlo pivo &bull; 4,9 % alk.</div>
+            <h3>Laško Club</h3>
+            <p class="beer-desc">
+              Posebno svetlo pivo z nežnejšo grenkobo in svežo aromo. Priljubljena izbira za
+              družabne večere in kulinarične kombinacije.
+            </p>
+          </div>
+          <div class="beer-footer">
+            <span class="price">1,35 €</span>
+            <a href="kontakt.html" class="btn btn-primary">Povpraševanje</a>
+          </div>
+        </article>
+
+        <article class="beer-card" data-kategorija="temno">
+          <div>
+            <img src="img/dark.svg" alt="Laško Dark">
+            <div class="beer-meta">Temno pivo &bull; 5,9 % alk.</div>
+            <h3>Laško Dark</h3>
+            <p class="beer-desc">
+              Temno pivo z značilnim vonjem po praženem sladu, karameli in rahli kavi. Odlično se
+              poda k mesnim jedem in sladicam.
+            </p>
+          </div>
+          <div class="beer-footer">
+            <span class="price">1,45 €</span>
+            <a href="kontakt.html" class="btn btn-primary">Povpraševanje</a>
+          </div>
+        </article>
+
+        <article class="beer-card" data-kategorija="svetlo">
+          <div>
+            <img src="img/nefiltrirano.svg" alt="Laško Nefiltrirano">
+            <div class="beer-meta">Svetlo nefiltrirano &bull; 4,9 % alk.</div>
+            <h3>Laško Nefiltrirano</h3>
+            <p class="beer-desc">
+              Naravno motno pivo s kvasom, polnega in mehkega okusa, ki ohranja pristne arome
+              sveže zvarjenega piva neposredno iz ležalnih tankov.
+            </p>
+          </div>
+          <div class="beer-footer">
+            <span class="price">1,49 €</span>
+            <a href="kontakt.html" class="btn btn-primary">Povpraševanje</a>
+          </div>
+        </article>
+
+        <article class="beer-card" data-kategorija="radler">
+          <div>
+            <img src="img/radler.svg" alt="Laško Radler Grenivka">
+            <div class="beer-meta">Radler &bull; 2,0 % alk.</div>
+            <h3>Laško Radler Grenivka</h3>
+            <p class="beer-desc">
+              Osvežilna mešanica laškega svetlega piva in naravnega soka grenivke za prijetno
+              grenko-sladko poletno osvežitev.
+            </p>
+          </div>
+          <div class="beer-footer">
+            <span class="price">1,39 €</span>
+            <a href="kontakt.html" class="btn btn-primary">Povpraševanje</a>
+          </div>
+        </article>
+
+        <article class="beer-card" data-kategorija="brezalkoholno">
+          <div>
+            <img src="img/malt.svg" alt="Laško 0,0 %">
+            <div class="beer-meta">Brezalkoholno &bull; 0,0 % alk.</div>
+            <h3>Laško 0,0 %</h3>
+            <p class="beer-desc">
+              Varjeno brez kompromisov pri okusu, z 0,0 % alkohola. Primerno za aktivne dni,
+              voznike in vse ljubitelje hmeljne svežine.
+            </p>
+          </div>
+          <div class="beer-footer">
+            <span class="price">1,19 €</span>
+            <a href="kontakt.html" class="btn btn-primary">Povpraševanje</a>
+          </div>
+        </article>
+      </div>
+      <p id="ni-zadetkov" style="display:none; margin-top: 20px; font-weight: 700; color: #8c2d19;">
+        Za izbrani filter ali iskalni niz ni najdenih izdelkov.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-info">
+        <p><strong>Pivovarna Laško Union d.o.o.</strong></p>
+        <p>Trubarjeva ulica 28, 3270 Laško &bull; Tel: +386 3 734 80 00 &bull; info@lasko.eu</p>
+        <p class="footer-warning">Minister za zdravje opozarja: Uživanje alkohola lahko škoduje zdravju!</p>
+      </div>
+      <form class="newsletter-form" aria-label="Prijava na novice">
+        <label for="footer-email">Prijava na novice:</label>
+        <input type="email" id="footer-email" placeholder="vas.naslov@primer.si" required>
+        <button type="submit" class="btn btn-secondary">Prijava</button>
+        <div id="prijava-status" class="newsletter-status"></div>
+      </form>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
