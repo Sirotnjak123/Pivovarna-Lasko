@@ -1,0 +1,11 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" width="280" height="200">
+  <rect width="280" height="200" rx="10" fill="#f7f1e3"/>
+  <ellipse cx="140" cy="176" rx="42" ry="8" fill="#000000" opacity="0.12"/>
+  <path d="M128 22 L152 22 L154 55 Q170 72 170 92 L170 166 Q170 174 160 174 L120 174 Q110 174 110 166 L110 92 Q110 72 126 55 Z" fill="#6e471b"/>
+  <rect x="125" y="16" width="30" height="9" rx="3" fill="#6e471b"/>
+  <path d="M120 96 L120 164" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.22"/>
+  <rect x="112" y="94" width="56" height="54" rx="4" fill="#e6b84c" stroke="#d4af37" stroke-width="1.2"/>
+  <text x="140" y="118" text-anchor="middle" font-family="Georgia, serif" font-size="10" font-weight="bold" fill="#2b1810">NEFILTR.</text>
+  <line x1="120" y1="124" x2="160" y2="124" stroke="#2b1810" stroke-width="1" opacity="0.5"/>
+  <text x="140" y="138" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="8.5" font-weight="bold" fill="#2b1810">4,9 % ALK.</text>
+</svg>
