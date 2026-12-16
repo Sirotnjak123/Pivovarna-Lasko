@@ -1,0 +1,115 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[slovene]{babel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{hyperref}
+
+\title{\textbf{Dokumentacija spletne aplikacije Pivovarna Laško} \\ \large Naloga 7: Razvoj spletne aplikacije}
+\author{Nikola Mršić, Jure Pintar, Ožbej \\ \small Skupina: Pivovarna Laško}
+\date{December 2026}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+\newpage
+
+\section{Uvod in kratek opis spletne strani}
+\label{sec:uvod}
+
+V okviru projektne naloge smo na podlagi predhodno izdelanih žičnih modelov in seznama funkcionalnosti razvili predstavitveno spletno stran za podjetje \textbf{Pivovarna Laško}. Spletna stran je zasnovana v prepoznavni celostni grafični podobi podjetja (temno zelena, zlata in svetla podlaga) ter je v celoti odzivna za prikaz na različnih napravah.
+
+Spletno mesto je sestavljeno iz treh medsebojno povezanih podstrani, do katerih obiskovalec dostopa preko skupne navigacijske vrstice v glavi dokumenta:
+\begin{enumerate}
+  \item \textbf{Domov (\texttt{index.html}):} Začetna stran s predstavitvijo tradicije pivovarne od leta 1825, izborom treh najbolj priljubljenih piv ter pregledom ključnih zgodovinskih mejnikov.
+  \item \textbf{Katalog (\texttt{katalog.html}):} Pregleden katalog šestih izdelkov Pivovarne Laško z možnostjo sprotnega filtriranja po vrsti pijače in iskanja po imenu.
+  \item \textbf{Kontakt in ogled (\texttt{kontakt.html}):} Stran s spletnim obrazcem za rezervacijo vodenega ogleda pivovarne in splošna povpraševanja, dopolnjena s shematskim zemljevidom lokacije v Laškem ter kontaktnimi podatki.
+\end{enumerate}
+
+\section{Tehnični del}
+\label{sec:tehnicni}
+
+\subsection{Struktura projekta}
+
+Repozitorij projekta je organiziran v pregledno strukturo map in datotek:
+\begin{itemize}
+  \item \texttt{index.html}, \texttt{katalog.html}, \texttt{kontakt.html} -- glavne HTML5 datoteke spletne aplikacije.
+  \item \texttt{style.css} -- skupna zunanja CSS datoteka, ki skrbi za enotno barvno paleto, tipografijo, postavitev glave, navigacije, kartic, obrazcev in noge ter odzivnost (\emph{media queries}).
+  \item \texttt{script.js} -- skripta JavaScript, ki omogoča interaktivno filtriranje izdelkov v katalogu, iskanje po besedilu in potrditev oddaje obrazcev.
+  \item \texttt{img/} -- mapa z vektorskimi grafikami (`.svg`): logotip (\texttt{logo.svg}), ilustracija pivovarne (\texttt{pivovarna-hero.svg}), zemljevid (\texttt{zemljevid-lasko.svg}) in grafike šestih piv (\texttt{zlatorog.svg}, \texttt{club.svg}, \texttt{dark.svg}, \texttt{nefiltrirano.svg}, \texttt{radler.svg}, \texttt{malt.svg}).
+  \item \texttt{docs/} -- mapa s projektno dokumentacijo v LaTeXu (\texttt{dokumentacija.tex}, \texttt{dokumentacija.pdf}) in posnetki zaslona spletnih strani.
+  \item \texttt{.github/workflows/deploy.yml} -- konfiguracija GitHub Actions za samodejno gradnjo in objavo strani na GitHub Pages ob vsaki spremembi HTML, CSS, JS ali slikovnih datotek na veji \texttt{main}.
+  \item \texttt{.gitignore} -- datoteka, ki preprečuje sledenje pomožnim datotekam prevajalnika LaTeX (\texttt{*.aux}, \texttt{*.log}, \texttt{*.toc}), sistemskim datotekam (\texttt{.DS\_Store}, \texttt{Thumbs.db}) in nastavitvam urejevalnikov (\texttt{.vscode/}).
+  \item \texttt{README.md} -- osnovni opis repozitorija s povezavo do objavljene spletne strani.
+\end{itemize}
+
+\subsection{Opis posameznih strani in povezave med njimi}
+
+Vse tri strani si delijo enotno glavo (\texttt{<header>}) z logotipom, ki vodi na \texttt{index.html}, in navigacijskim menijem (\texttt{<nav>}) s povezavami na \emph{1. Domov}, \emph{2. Katalog} in \emph{3. Kontakt in ogled}. Aktivni zavihek je poudarjen z zlato barvo.
+
+Na začetni strani \texttt{index.html} sta v uvodnem delu dva gumba za hiter prehod: \emph{Katalog piv} (povezava na \texttt{katalog.html}) in \emph{Rezerviraj ogled} (povezava na \texttt{kontakt.html}). Iz vsake kartice priljubljenih piv na domači strani povezava vodi v katalog, na strani \texttt{katalog.html} pa gumbi \emph{Povpraševanje} na posameznih karticah vodijo na stran \texttt{kontakt.html}. Na kontaktni strani je poleg gumba za oddajo obrazca še gumb \emph{Nazaj Domov}, ki uporabnika vrne na \texttt{index.html}. Vse strani povezuje tudi skupna noga (\texttt{<footer>}) s kontaktnimi podatki in obrazcem za prijavo na e-novice.
+
+\subsection{Uporabljene tehnologije in orodja}
+
+Pri razvoju in dokumentiranju projekta smo uporabili naslednja orodja in tehnologije:
+\begin{itemize}
+  \item \textbf{HTML5 in CSS3:} za semantično strukturo dokumentov, postavitev elementov (CSS Grid in Flexbox) ter odzivno oblikovanje.
+  \item \textbf{JavaScript (ES6):} za filtriranje kataloga izdelkov in odzivno validacijo obrazcev na strani odjemalca.
+  \item \textbf{SVG:} za izdelavo lahkih in ostrih vektorskih grafik ter ikon.
+  \item \textbf{Git in GitHub:} za porazdeljeno vodenje različic (delo na lastnih vejah prek ukazne vrstice Git CLI in združevanje v vejo \texttt{main}).
+  \item \textbf{GitHub Pages in GitHub Actions:} za samodejno neprekinjeno objavo (\emph{CI/CD}) spletne strani.
+  \item \textbf{Visual Studio Code in LaTeX:} za urejanje izvorne kode in pripravo tehnične dokumentacije.
+\end{itemize}
+
+\subsection{Postopek prenosa in lokalnega zagona projekta}
+
+Za prenos projekta na drug računalnik in lokalni ogled spletne strani uporabnik izvede naslednje korake v ukazni vrstici (Git Bash ali Terminal):
+\begin{enumerate}
+  \item Kloniranje repozitorija z GitHuba:
+  \begin{verbatim}
+  git clone https://github.com/Sirotnjak123/Pivovarna-Lasko.git
+  \end{verbatim}
+  \item Premik v mapo projekta:
+  \begin{verbatim}
+  cd Pivovarna-Lasko
+  \end{verbatim}
+  \item Odpiranje začetne strani v spletnem brskalniku: dvoklik na datoteko \texttt{index.html} v raziskovalcu ali zagon iz ukazne vrstice (\texttt{start index.html} na Windows, \texttt{open index.html} na macOS oziroma \texttt{xdg-open index.html} na Linuxu). Ker aplikacija deluje povsem na strani odjemalca, dodatni strežniki ali podatkovne baze niso potrebni.
+\end{enumerate}
+
+\section{Navodila za uporabo}
+\label{sec:navodila}
+
+\subsection{Uporaba spletne strani z vidika obiskovalca}
+
+Obiskovalec najprej vstopi na domačo stran (slika~\ref{fig:domov}), kjer se seznani z zgodovino in ponudbo Pivovarne Laško. V zgornji vrstici ali preko gumbov v uvodnem delu lahko kadar koli preklopi na katalog ali obrazec za rezervacijo.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.78\textwidth]{zaslon_domov.png}
+  \caption{Začetna stran spletne aplikacije (\texttt{index.html}) z uvodnim delom, priljubljenimi pivi in časovnim trakom zgodovine.}
+  \label{fig:domov}
+\end{figure}
+
+Na strani \emph{Katalog} (slika~\ref{fig:katalog}) si lahko uporabnik ogleda vseh šest izdelkov. Z izbiro gumbov nad katalogom (\emph{Vsi izdelki}, \emph{Svetlo}, \emph{Temno}, \emph{Radler}, \emph{Brezalk.}) lahko seznam takoj zoži na želeno kategorijo, v iskalno polje \emph{Išči} pa vpiše poljubno ključno besedo. Klik na gumb \emph{Povpraševanje} na kateri koli kartici ga preusmeri na kontaktni obrazec.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.78\textwidth]{zaslon_katalog.png}
+  \caption{Stran kataloga piv (\texttt{katalog.html}) z vrstico za filtriranje, iskalnikom in mrežo šestih izdelkov.}
+  \label{fig:katalog}
+\end{figure}
+
+Na strani \emph{Kontakt in ogled} (slika~\ref{fig:kontakt}) lahko obiskovalec na levi strani vnese svoje ime, e-poštni naslov, izbere vrsto ogleda iz spustnega seznama, določi želeni datum ter dopiše sporočilo. Po kliku na gumb \emph{Pošlji povpraševanje} se pod obrazcem izpiše potrditev uspešne oddaje. Gumb \emph{Nazaj Domov} ga vrne na začetno stran. Na desni strani so prikazani zemljevid lokacije v Laškem, točen naslov in termini vodenih ogledov. V spodnjem delu katere koli strani se lahko obiskovalec preko obrazca v nogi prijavi tudi na e-novice.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.82\textwidth]{zaslon_kontakt.png}
+  \caption{Stran za rezervacijo ogleda in kontakt (\texttt{kontakt.html}) z obrazcem, zemljevidom in kontaktnimi podatki.}
+  \label{fig:kontakt}
+\end{figure}
+
+\end{document}
