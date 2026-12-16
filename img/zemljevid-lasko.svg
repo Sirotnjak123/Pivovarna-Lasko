@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320" width="500" height="320">
+  <rect width="500" height="320" rx="10" fill="#e8efe9"/>
+  <!-- Roads and Savinja River -->
+  <path d="M0 190 Q140 160 250 185 T500 160" fill="none" stroke="#5b9bd5" stroke-width="24" opacity="0.65"/>
+  <path d="M40 0 L190 320" fill="none" stroke="#ffffff" stroke-width="14"/>
+  <path d="M0 110 L500 135" fill="none" stroke="#ffffff" stroke-width="10"/>
+  <path d="M180 120 L380 290" fill="none" stroke="#d9d9d9" stroke-width="8"/>
+  <!-- Green areas -->
+  <circle cx="95" cy="60" r="35" fill="#9cc4a7" opacity="0.6"/>
+  <circle cx="420" cy="240" r="45" fill="#9cc4a7" opacity="0.6"/>
+  <!-- Brewery Marker -->
+  <circle cx="245" cy="130" r="28" fill="#0d3b22" opacity="0.18"/>
+  <path d="M245 72 C226 72 212 87 212 105 C212 128 245 162 245 162 C245 162 278 128 278 105 C278 87 264 72 245 72 Z" fill="#0d3b22" stroke="#d4af37" stroke-width="3"/>
+  <circle cx="245" cy="105" r="11" fill="#d4af37"/>
+  <!-- Labels -->
+  <rect x="135" y="16" width="220" height="36" rx="6" fill="#ffffff" stroke="#0d3b22" stroke-width="1.5"/>
+  <text x="245" y="39" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" font-weight="bold" fill="#0d3b22">Trubarjeva ulica 28, 3270 Laško</text>
+  <text x="415" y="195" font-family="Segoe UI, sans-serif" font-size="12" font-weight="bold" fill="#2b5f8c">Reka Savinja</text>
+</svg>

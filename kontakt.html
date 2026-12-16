@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt in rezervacija ogleda – Pivovarna Laško</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a href="index.html" class="logo-link" aria-label="Pivovarna Laško Domov">
+        <img src="img/logo.svg" alt="Logotip Pivovarna Laško 1825">
+      </a>
+      <nav aria-label="Glavna navigacija">
+        <ul>
+          <li><a href="index.html">1. Domov</a></li>
+          <li><a href="katalog.html">2. Katalog</a></li>
+          <li><a href="kontakt.html" class="active">3. Kontakt in ogled</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="contact-grid">
+      <!-- Levi stolpec: Obrazec za rezervacijo ogleda pivovarne -->
+      <section class="card-box">
+        <h1>Rezervacija ogleda pivovarne</h1>
+        <p style="margin-bottom: 18px; color: #556159;">
+          Izpolnite spodnji obrazec za rezervacijo vodenega ogleda varilnice in degustacije ali
+          nam pošljite splošno povpraševanje.
+        </p>
+
+        <form id="rezervacija-obrazec">
+          <div class="form-group">
+            <label for="ime">Ime in priimek</label>
+            <input type="text" id="ime" name="ime" placeholder="Vnesite ime in priimek..." required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-poštni naslov</label>
+            <input type="email" id="email" name="email" placeholder="ime.priimek@primer.si" required>
+          </div>
+
+          <div class="form-group">
+            <label for="vrsta-ogleda">Vrsta ogleda</label>
+            <select id="vrsta-ogleda" name="vrsta-ogleda">
+              <option value="Klasični ogled pivovarne z degustacijo">Klasični ogled pivovarne z degustacijo</option>
+              <option value="Zgodovinski ogled in muzejska zbirka">Zgodovinski ogled in muzejska zbirka</option>
+              <option value="Skupinski poslovni ogled">Skupinski poslovni ogled</option>
+              <option value="Splošno povpraševanje o izdelkih">Splošno povpraševanje o izdelkih</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="datum">Želeni datum</label>
+            <input type="date" id="datum" name="datum" required>
+          </div>
+
+          <div class="form-group">
+            <label for="sporocilo">Sporočilo</label>
+            <textarea id="sporocilo" name="sporocilo" rows="4" placeholder="Vnesite število obiskovalcev, želeno uro ali dodatne opombe..."></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Pošlji povpraševanje</button>
+            <a href="index.html" class="btn btn-outline">Nazaj Domov</a>
+          </div>
+          <div id="rezervacija-status" class="status-msg"></div>
+        </form>
+      </section>
+
+      <!-- Desni stolpec: Kje nas najdete in ostali podatki -->
+      <aside class="card-box">
+        <h2>Kje nas najdete?</h2>
+        <div class="map-box">
+          <img src="img/zemljevid-lasko.svg" alt="Zemljevid lokacije Pivovarne Laško ob reki Savinji">
+        </div>
+
+        <h3>Ostali podatki</h3>
+        <ul class="info-list">
+          <li><strong>Naslov:</strong> Trubarjeva ulica 28, 3270 Laško, Slovenija</li>
+          <li><strong>Telefon za oglede:</strong> +386 3 734 80 00</li>
+          <li><strong>E-pošta:</strong> ogledi@lasko.eu</li>
+          <li><strong>Termini ogledov:</strong> Torek – Petek ob 10.00 in 14.00</li>
+          <li><strong>Sobota:</strong> ob 11.00, 14.00 in 16.00 (po predhodni najavi)</li>
+          <li><strong>Minimalna starost:</strong> Degustacija je dovoljena polnoletnim osebam (18+).</li>
+        </ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-info">
+        <p><strong>Pivovarna Laško Union d.o.o.</strong></p>
+        <p>Trubarjeva ulica 28, 3270 Laško &bull; Tel: +386 3 734 80 00 &bull; info@lasko.eu</p>
+        <p class="footer-warning">Minister za zdravje opozarja: Uživanje alkohola lahko škoduje zdravju!</p>
+      </div>
+      <form class="newsletter-form" aria-label="Prijava na novice">
+        <label for="footer-email">Prijava na novice:</label>
+        <input type="email" id="footer-email" placeholder="vas.naslov@primer.si" required>
+        <button type="submit" class="btn btn-secondary">Prijava</button>
+        <div id="prijava-status" class="newsletter-status"></div>
+      </form>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
